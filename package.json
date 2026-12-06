@@ -9,7 +9,7 @@
   "author": "Thomas Alves <thomasalves1111@gmai.com>",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.17.3",
+    "express": "^4.22.0",
     "loader": "^2.1.1",
     "nodemailer": "^10.1.4",
     "nodemailer-express-handlebars": "^4.0.0"
